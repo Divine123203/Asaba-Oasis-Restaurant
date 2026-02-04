@@ -9,7 +9,7 @@ const Hero = () => {
             <motion.div
                 className="hero-background"
                 style={{ willChange: 'transform' }}
-                initial={{ scale: 1.2 }}
+                initial={{ scale: 1.1 }}
                 animate={{ scale: 1 }}
                 transition={{ duration: 1.5, ease: "easeOut" }}
             >

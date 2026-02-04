@@ -30,13 +30,17 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
 }
 
 body {
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
   background-color: var(--bg-dark);
   color: var(--text-main);
   font-family: var(--font-sans);
-  overflow-x: hidden;
   line-height: 1.6;
 }
 
