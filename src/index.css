@@ -80,6 +80,12 @@ a {
   padding: 0 2rem;
 }
 
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+}
+
 /* Glassmorphism Utility */
 .glass {
   background: rgba(255, 255, 255, 0.7);
